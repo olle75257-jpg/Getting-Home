@@ -1,3 +1,11 @@
 63f7b34db8d8cdea90c76aacccf841ec
-::res://::1767361759
+::res://::1767595813
 icon.svg::CompressedTexture2D::6371561472258101785::1767361732::1767361762::1::::<><><>0<>0<>c5c5106412226312f02bd1b49fe13483<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+game.tscn::PackedScene::652332703133509245::1767595681::0::1::::<><><>0<>0<><>::
+::res://placeholder_spritesheets/::1767595813
+placeholder8.png::CompressedTexture2D::1113187257254567197::1767595813::1767595813::1::::<><><>0<>0<>074783b708e4a0b488831fbd73d54cfd<>res://.godot/imported/placeholder8.png-d51c8a3896134f4cbcaa58f04587b93a.ctex::
+placeholder16.png::CompressedTexture2D::5331454933573803387::1767595813::1767595813::1::::<><><>0<>0<>aafcc773889f54596a275c7ef8d1508b<>res://.godot/imported/placeholder16.png-9858699719297a74685cf772dbfa115c.ctex::
+placeholder32.png::CompressedTexture2D::8093927253704170256::1767595813::1767595813::1::::<><><>0<>0<>d51c0f152a2179073a58a68ba20fb4fa<>res://.godot/imported/placeholder32.png-f4c1f7a304e19c08c1b6599aa6ec49c3.ctex::
+placeholder64.png::CompressedTexture2D::36113503961842919::1767595813::1767595814::1::::<><><>0<>0<>d7d62c6506d0531cc0de34d5b2858b5e<>res://.godot/imported/placeholder64.png-9ac498295391feb132cffb3f4bef7fe2.ctex::
+placeholder128.png::CompressedTexture2D::3336347641156876813::1767595813::1767595814::1::::<><><>0<>0<>257839ce03dc48852fd776e0013fdf65<>res://.godot/imported/placeholder128.png-b3444e7e049d8bb4c8c51fa0986418a6.ctex::
+Readme.txt::TextFile::-1::1767595813::0::1::::<><><>0<>0<><>::
